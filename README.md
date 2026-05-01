@@ -1,0 +1,48 @@
+# Amandeep Verma | Space Portfolio
+
+![Amandeep Verma Space Portfolio](/.github/images/img_main.png)
+
+A high-performance, interactive 3D portfolio built with **Next.js 16**, **Three.js**, and **Framer Motion**. This project showcases my skills in full-stack development, AI-powered applications, and modern UI/UX design.
+
+## ✨ Features
+
+- **3D Immersive Experience**: Interactive 3D models using React Three Fiber and Three.js.
+- **AI Integration**: Showcase of projects like Ignite Fitness with Groq AI API.
+- **Dynamic Projects**: Interactive cards with Live Demo and Source Code links.
+- **Responsive Design**: Fully optimized for all device sizes (Mobile, Tablet, Desktop).
+- **Premium Animations**: Smooth transitions and micro-animations powered by Framer Motion.
+
+## 🛠️ Tech Stack
+
+- **Frontend**: React.js, Next.js, Tailwind CSS, Three.js, React Three Fiber, Framer Motion
+- **Backend**: Node.js, Express.js, MongoDB
+- **Tools**: Git, VS Code, Vercel, Netlify
+
+## 🚀 Getting Started
+
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/amanverma0001/space-portfolio.git
+   ```
+
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+3. **Run the development server**:
+   ```bash
+   npm run dev
+   ```
+
+## 📸 Screenshots
+
+![Modern UI/UX](/.github/images/img1.png)
+![Showcase your skills](/.github/images/img2.png)
+![Showcase your projects](/.github/images/img4.png)
+
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+Built with ❤️ by [Amandeep Verma](https://github.com/amanverma0001)
