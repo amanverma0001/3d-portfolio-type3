@@ -1,6 +1,6 @@
 # Amandeep Verma | Space Portfolio
 
-![Amandeep Verma Space Portfolio](/screenshots/ss1.png)
+![Amandeep Verma Space Portfolio](public/screenshots/ss1.png)
 
 A high-performance, interactive 3D portfolio built with **Next.js 16**, **Three.js**, and **Framer Motion**. This project showcases my skills in full-stack development, AI-powered applications, and modern UI/UX design.
 
@@ -37,9 +37,9 @@ A high-performance, interactive 3D portfolio built with **Next.js 16**, **Three.
 
 ## 📸 Screenshots
 
-![Modern UI/UX](/screenshots/ss2.png)
-![Showcase your skills](/screenshots/ss3.png)
-![Showcase your projects](/screenshots/ss4.png)
+![Modern UI/UX](public/screenshots/ss2.png)
+![Showcase your skills](public/screenshots/ss3.png)
+![Showcase your projects](public/screenshots/ss4.png)
 
 ## 📄 License
 
