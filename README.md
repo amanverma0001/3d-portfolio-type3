@@ -48,3 +48,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 Built with ❤️ by [Amandeep Verma](https://github.com/amanverma0001)
 
 <!-- update_portfolio 1 -->
+
+<!-- update_portfolio 2 -->
