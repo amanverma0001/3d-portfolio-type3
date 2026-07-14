@@ -46,3 +46,5 @@ A high-performance, interactive 3D portfolio built with **Next.js 16**, **Three.
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 Built with ❤️ by [Amandeep Verma](https://github.com/amanverma0001)
+
+<!-- update_portfolio 1 -->
